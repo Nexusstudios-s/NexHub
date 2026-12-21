@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://i.imgur.com/ouKE49Z.png" alt="NOMBRE_DE_LA_APP" width="600">
+  <img src="https://i.imgur.com/ouKE49Z.png" alt="NexHub" width="600">
 </p>
 
-<h1 align="center">NOMBRE_DE_LA_APP</h1>
+<h1 align="center">◈ NexHub ◈</h1>
 
 <p align="center">
   Todos tus juegos y bibliotecas en una sola aplicación.
@@ -16,37 +16,37 @@
 
 ---
 
-## 📖 ¿Qué es?
+## ❖ ¿Qué es?
 
-**NOMBRE_DE_LA_APP** es una aplicación para **Windows** y **Linux** que te permite tener **todos tus juegos y bibliotecas en un solo lugar**.
+**NexHub** es una aplicación para **Windows** y **Linux** que te permite tener **todos tus juegos y bibliotecas en un solo lugar**.
 
-Se acabó abrir cinco launchers distintos para jugar: reúne todo en una sola interfaz, ordenada y fácil de usar.
+Se acabó abrir cinco launchers distintos para jugar: NexHub reúne todo en una sola interfaz, ordenada y fácil de usar.
 
-## ✨ Características
+## ✦ Características
 
-- 🎮 Todas tus bibliotecas de juegos en una sola app
-- 🖥️ Compatible con **Windows** y **Linux**
-- ⚡ Rápida y ligera
-- 🗂️ Organiza y accede a tus juegos fácilmente
+- ▸ Todas tus bibliotecas de juegos en una sola app
+- ▸ Compatible con **Windows** y **Linux**
+- ▸ Rápida y ligera
+- ▸ Organiza y accede a tus juegos fácilmente
 
-## 🚀 Próximamente (Coming Soon)
+## ◇ Próximamente (Coming Soon)
 
-- 🔧 **Integración con Steam Tools** para acceder a juegos gratis de Steam
+- ▸ **Integración con Steam Tools** para acceder a juegos gratis de Steam
 
-## 📥 Instalación
+## ⬇ Instalación
 
 1. Ve a la sección de [Releases](../../releases).
 2. Descarga la versión para tu sistema (Windows o Linux).
-3. Ejecuta la aplicación y agrega tus bibliotecas.
+3. Ejecuta NexHub y agrega tus bibliotecas.
 
-## 🤝 Contribuir
+## ⚑ Contribuir
 
 ¿Tienes ideas o encontraste un error? Abre un [issue](../../issues) o envía un pull request.
 
-## 📄 Licencia
+## § Licencia
 
 Distribuido bajo la licencia que elijas (por ejemplo, MIT). Revisa el archivo `LICENSE`.
 
 ---
 
-<p align="center">Hecho con ❤️ para los gamers</p>
+<p align="center">★ Hecho para los gamers ★</p>
