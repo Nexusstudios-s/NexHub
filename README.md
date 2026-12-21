@@ -1,105 +1,55 @@
-```{=html}
-<p align="center">
-```
-`<img src="https://i.imgur.com/ouKE49Z.png" alt="NexHub Banner" width="100%">`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<h1 align="center">
-```
-NexHub
-```{=html}
-</h1>
-```
-```{=html}
-<p align="center">
-```
-`<strong>`{=html}Your Games. Your Libraries. One
-Hub.`</strong>`{=html}`<br>`{=html} Una sola aplicación para reunir todo
-tu mundo gaming.
-```{=html}
-</p>
-```
+# Tux Linux
 
-------------------------------------------------------------------------
+\<p align="center">   \<img src="[https://i.imgur.com/ouKE49Z.png](https://i.imgur.com/ouKE49Z.png)" alt="Tux Linux" width="100%"> \</p>
 
-## ¿Qué es NexHub?
+\<p align="center">   \<strong>All your games. One place.\</strong> \</p>
 
-**NexHub** es una aplicación multiplataforma diseñada para Windows y
-Linux que permite centralizar tus videojuegos, bibliotecas y
-herramientas gaming en un solo lugar.
+\<p align="center">   \<img src="[https://img.shields.io/badge/Windows-Supported-blue?style=flat-square](https://img.shields.io/badge/Windows-Supported-blue?style=flat-square)">   \<img src="[https://img.shields.io/badge/Linux-Supported-orange?style=flat-square](https://img.shields.io/badge/Linux-Supported-orange?style=flat-square)">   \<img src="[https://img.shields.io/badge/Status-In%20Development-yellow?style=flat-square](https://img.shields.io/badge/Status-In%20Development-yellow?style=flat-square)"> \</p>
 
-Olvídate de tener todo disperso entre diferentes aplicaciones. NexHub
-busca ofrecer una experiencia unificada desde la que puedas organizar,
-administrar y acceder a tu colección de juegos de manera sencilla,
-rápida y cómoda.
+## Overview
 
-Nuestro objetivo es crear un centro gaming donde todo lo que necesitas
-esté al alcance de un solo clic.
+Tux Linux is a desktop application designed for Windows and Linux that brings all your video games and gaming libraries together in one place.
 
-## Características principales
+Its goal is to simplify the way you organize, access and manage your games through a centralized, modern and intuitive interface.
 
--   **Biblioteca unificada:** reúne tus juegos en una sola aplicación.
--   **Multiplataforma:** compatibilidad con Windows y Linux.
--   **Gestión de juegos:** organiza y administra tu colección.
--   **Acceso centralizado:** ten tus bibliotecas gaming en un mismo
-    entorno.
--   **Interfaz moderna:** experiencia intuitiva, limpia y fácil de
-    utilizar.
--   **Ecosistema en expansión:** nuevas integraciones y herramientas en
-    desarrollo.
+No more switching between multiple applications to find your games. Everything you need, in one place.
 
-## Próximamente \| Coming Soon
+## Features
+
+- **Unified Library:** Bring your games together in a single application.
+- **Cross-platform:** Designed for Windows and Linux.
+- **Game Management:** Organize and access your collection easily.
+- **Modern Interface:** A clean, intuitive and user-friendly experience.
+- **Centralized Access:** Manage your gaming libraries from one place.
+
+## Coming Soon
 
 ### Steam Tools Integration
 
-Estamos trabajando en una futura integración con Steam Tools para
-ampliar las posibilidades de NexHub.
+An upcoming integration with Steam Tools is planned to expand the Tux Linux experience.
 
-Esta integración estará orientada a facilitar el descubrimiento y acceso
-a juegos gratuitos disponibles en Steam, además de incorporar nuevas
-herramientas y funciones relacionadas con el ecosistema gaming.
+The integration will focus on providing access to free-to-play games available on Steam and making game discovery and library management more convenient.
 
-**Próximas novedades:**
+More features and improvements are currently in development.
 
--   Integración con herramientas de Steam.
--   Acceso y descubrimiento de juegos gratuitos.
--   Nuevas funciones para administrar bibliotecas.
--   Mejoras en la experiencia gaming.
+## Supported Platforms
 
-> Las funciones anunciadas están en desarrollo y pueden cambiar antes de
-> su lanzamiento. El acceso a juegos se limitará a opciones gratuitas y
-> legítimas disponibles en Steam.
+| Platform | Support   |
+| -------- | --------- |
+| Windows  | Supported |
+| Linux    | Supported |
 
-## Plataformas compatibles
+## Development
 
-  Sistema operativo   Compatibilidad
-  ------------------- ----------------------------
-  Windows             Disponible / En desarrollo
-  Linux               Disponible / En desarrollo
+Tux Linux is currently under development. New features, improvements and integrations are planned for future releases.
 
-## Nuestra visión
+## Support the Project
 
-NexHub nace con una idea: simplificar la forma en que accedemos a
-nuestros videojuegos.
+If you like the project, consider giving this repository a star. Your support helps us continue developing and improving Tux Linux.
 
-Queremos construir una plataforma que conecte diferentes bibliotecas,
-herramientas y servicios gaming en un único espacio, ofreciendo una
-experiencia cada vez más completa.
+---
 
-## Stay Tuned
-
-**NexHub --- Everything Gaming, One Place.**
-
-Más que una biblioteca. Tu centro gaming.
-
-------------------------------------------------------------------------
-
-```{=html}
-<p align="center">
-```
-Made for gamers. Built for everyone.
-```{=html}
-</p>
-```
+\<p align="center">
+&#x20; \<strong>Tux Linux\</strong>\<br>
+&#x20; All your games. One place.
+\</p>
