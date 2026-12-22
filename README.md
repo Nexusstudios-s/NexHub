@@ -29,9 +29,11 @@ Se acabó abrir cinco launchers distintos para jugar: NexHub reúne todo en una 
 - ▸ Rápida y ligera
 - ▸ Organiza y accede a tus juegos fácilmente
 
-## ◇ Próximamente (Coming Soon)
+## ◇ Ya Disponible (Integrado)
 
-- ▸ **Integración con Steam Tools** para acceder a juegos gratis de Steam
+- ▸ **Integración con openSteam Tools** para acceder a juegos gratis de Steam
+- ▸ **Integración con Hupcap Api** para acceder a juegos gratis de Steam
+- ▸ **Agregar Juegos de Steam Desde NexHub** para agregar juegos a la biblioteca de Steam
 
 ## ⬇ Instalación
 
